@@ -1,0 +1,7 @@
+{
+  "latestVersionCode": 129,
+  "latestVersionName": "1.3.98",
+  "minimumVersionCode": 126,
+  "updateMessage": "새로운 업데이트가 있습니다.\n\n주요 업데이트:\n- 하루 입금이 많을 때 알림이 멈추던 문제 수정\n- 입금자명이 금액처럼 적힌 입금은 금액을 직접 확인하도록 안내\n\n업데이트를 권장합니다.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.family.bankvoicealert"
+}
